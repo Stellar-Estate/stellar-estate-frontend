@@ -196,6 +196,7 @@ export const PropertyDetailPage: React.FC<PropertyDetailPageProps> = ({
                 className="btn-secondary"
                 style={{ padding: '0.25rem 0.6rem', fontSize: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.3rem', whiteSpace: 'nowrap' }}
                 title="Copy Vault Address"
+                aria-label={copiedVault ? 'Vault address copied' : 'Copy Stellar vault address to clipboard'}
                 data-testid="copy-vault-btn"
               >
                 {copiedVault ? <CheckCircle2 size={13} color="#10b981" /> : <Copy size={13} />}
